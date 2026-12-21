@@ -1,0 +1,10 @@
+INVOICE
+NextGen Services
+Reference: INV-1023
+
+Date: 2026-03-11
+Payment Deadline: 2026-04-10
+
+Amount Before Tax: 6231
+GST: 1121.58
+Grand Total: 7352.58 INR

@@ -1,0 +1,10 @@
+INVOICE
+Global Solutions
+Reference: INV-1021
+
+Date: 2026-03-05
+Payment Deadline: 2026-04-04
+
+Amount Before Tax: 10115
+GST: 1820.7
+Grand Total: 11935.7 INR

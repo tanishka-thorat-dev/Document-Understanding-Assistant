@@ -1,0 +1,12 @@
+BUSINESS INVOICE
+
+Vendor: Bright Systems
+Invoice Number: INV-1017
+Invoice Date: 2026-02-21
+Due Date: 2026-03-23
+
+Subtotal: INR 1869
+Tax: INR Not Provided
+Total Amount: INR 2205.42
+
+Thank you for your business.

@@ -1,0 +1,12 @@
+BUSINESS INVOICE
+
+Vendor: NextGen Services
+Invoice Number: INV-1028
+Invoice Date: 2026-03-26
+Due Date: 2026-04-25
+
+Subtotal: INR 8055
+Tax: INR 1449.9
+Total Amount: INR 9504.9
+
+Thank you for your business.

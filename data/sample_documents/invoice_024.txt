@@ -1,0 +1,10 @@
+INVOICE
+Prime Enterprises
+Reference: INV-1024
+
+Date: 2026-03-14
+Payment Deadline: 2026-04-13
+
+Amount Before Tax: 14848
+GST: 2672.64
+Grand Total: 17520.64 INR

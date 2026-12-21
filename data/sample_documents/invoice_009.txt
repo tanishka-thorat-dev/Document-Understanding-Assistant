@@ -1,0 +1,12 @@
+BUSINESS INVOICE
+
+Vendor: Prime Enterprises
+Invoice Number: INV-1009
+Invoice Date: 2026-01-28
+Due Date: 2026-02-27
+
+Subtotal: INR 3848
+Tax: INR 692.64
+Total Amount: INR 4540.64
+
+Thank you for your business.

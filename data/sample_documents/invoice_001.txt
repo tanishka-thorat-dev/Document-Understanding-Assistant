@@ -1,0 +1,12 @@
+BUSINESS INVOICE
+
+Vendor: Global Solutions
+Invoice Number: INV-1001
+Invoice Date: 2026-01-04
+Due Date: 2026-02-03
+
+Subtotal: INR 4648
+Tax: INR 836.64
+Total Amount: INR 5484.64
+
+Thank you for your business.

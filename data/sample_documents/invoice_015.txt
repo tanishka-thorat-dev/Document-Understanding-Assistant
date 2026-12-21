@@ -1,0 +1,12 @@
+BUSINESS INVOICE
+
+Vendor: ABC Technologies
+Invoice Number: INV-1015
+Invoice Date: 2026-02-15
+Due Date: 2026-03-17
+
+Subtotal: INR 8623
+Tax: INR 1552.14
+Total Amount: INR 10175.14
+
+Thank you for your business.
